@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend> Your details  </legend>
+            <label> Nume: <input type="text" name="nume"> </label> <br>
+            <label> Email: <input type="email" name="email"> </label>
+
+        </fieldset>
+        <fieldset>
+            <legend>Your review </legend>
+            <label for="text"> How did you hear about us? </label>
+            <select id="text" name="text">
+                <option>Google </option>
+                <option> Facebook </option>
+                <option> Tik tok</option>
+                <option> Instagram</option>
+                <option> De la un prieten </option>
+            </select> <br> 
+            <label> Would you visit again? </label> <br>
+            <input id="Yes" type="radio" name="yes">
+            <label for="Yes">Yes</label>
+             <input id="No" type="radio" name="no">
+            <label for="No">No</label>
+             <input id="Maybe" type="radio" name="maybe">
+            <label for="Maybe">Maybe</label> <br>
+            <label for="comments"> Comments:</label> <br>
+            <textarea id="comments" name="comments" rows="6" cols="60"></textarea> <br>
+            <input id="updates" type="checkbox" name="updates">
+            <label for="updates">Sign me up for email updates </label> <br>
+            <button type="submit" >Submit review</button>
+            
+        </fieldset>
+</body>
+</html>
